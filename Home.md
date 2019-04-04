@@ -13,3 +13,11 @@ https://www.psc.edu/hpc-workshop-series/current-workshop
 * Dimenstionality
 
 * DataFrames
+
+
+###Spark Recommendations System:
+ssh hchin001@bridges.psc.edu -p 2222
+cd BigData/Recommender/
+interact
+module load spark
+pyspark
